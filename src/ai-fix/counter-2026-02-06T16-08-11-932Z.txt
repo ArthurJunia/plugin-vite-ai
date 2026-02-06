@@ -1,0 +1,39 @@
+# Fix for /Users/arthur/Desktop/Cours - Junia/tp-plugin-typescript-ia/src/counter.ts
+
+## Error
+```
+Line 1: Unexpected token
+```
+
+## Solution
+The error "Unexpected token" at line 1 suggests that your JavaScript environment does not support ES module syntax (i.e., the `export` keyword). 
+
+If you're trying to run this code in a browser that doesn’t support modules directly, you have a few options:
+
+1. **Use a Script Tag with Type Module**:
+   Ensure your script has `type="module"` in the HTML:
+   ```html
+   <script type="module" src="your-script.js"></script>
+   ```
+
+2. **Remove the `export` Keyword**:
+   If not using modules, simply remove `export`:
+   ```javascript
+   function setupCounter(element) {
+     let counter = 0;
+     const setCounter = (count) => {
+       counter = count;
+       element.innerHTML = `count is ${counter}`;
+     };
+     element.addEventListener("click", () => setCounter(counter + 1));
+     setCounter(0);
+   }
+   ```
+
+3. **Use a Bundler**:
+   If you're working on a larger project, consider using a bundler like Webpack or Rollup to transpile your code.
+
+Choose the method that fits your project's structure best.
+
+---
+Generated: 06/02/2026 17:08:11

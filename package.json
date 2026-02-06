@@ -1,0 +1,22 @@
+{
+  "name": "tp-plugin-typescript-ia",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/esprima": "^4.0.6",
+    "@types/node": "^25.2.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "esprima": "^4.0.1",
+    "openai": "^6.18.0"
+  }
+}

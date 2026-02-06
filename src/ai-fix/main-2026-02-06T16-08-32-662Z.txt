@@ -1,0 +1,25 @@
+# Fix for /Users/arthur/Desktop/Cours - Junia/tp-plugin-typescript-ia/src/main.ts
+
+## Error
+```
+Line 1: Unexpected token
+```
+
+## Solution
+The error "Line 1: Unexpected token" typically occurs when your JavaScript code is being executed in an environment that does not support ES6 module syntax (e.g., `import` statements). Here are a few things to check and resolve this issue:
+
+1. **Environment Setup**: Ensure that you're running this in a module-supporting environment. If you are using Vite, Webpack, or another bundler, make sure they are correctly configured to handle ES modules.
+
+2. **File Extension**: Ensure your JavaScript file has a `.mjs` extension or include `type="module"` in your script tag if you are running it in a browser directly:
+   ```html
+   <script type="module" src="your-script.js"></script>
+   ```
+
+3. **Check Configuration**: Make sure your project (if using Vite or similar) is set up to handle TypeScript and CSS as modules. Verify `vite.config.js` is correctly configured.
+
+4. **Correct Entry Point**: Verify that you are pointing to the correct entry point script in your HTML file.
+
+If you've checked these points and the issue persists, please provide additional context about how you are running this code (e.g., built using Vite, running directly in a browser, etc.).
+
+---
+Generated: 06/02/2026 17:08:32
